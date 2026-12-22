@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/*
+data/processed/*
+
+# Model checkpoints
+checkpoints/*
+*.pt
+*.pth
+*.ckpt
+
+# Results generated locally
+results/plots/*
+results/metrics/*
+
+# Environment files
+.env
+.DS_Store

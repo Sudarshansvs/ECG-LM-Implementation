@@ -1,0 +1,20 @@
+dataset:
+  name: PTB-XL
+  version: "1.0.3"
+  sampling_rate: 100
+  duration_seconds: 10
+  number_of_leads: 12
+
+paths:
+  root: data/raw/ptb-xl
+  metadata: data/raw/ptb-xl/ptbxl_database.csv
+  statements: data/raw/ptb-xl/scp_statements.csv
+
+split:
+  column: strat_fold
+  train_folds: [1, 2, 3, 4, 5, 6, 7, 8]
+  validation_folds: [9]
+  test_folds: [10]
+
+compute:
+  device: cpu
