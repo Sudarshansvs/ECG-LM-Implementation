@@ -1,0 +1,17 @@
+{
+  "experiment": "stage2_single_sample_baseline",
+  "ecg_id": 1,
+  "position": 0,
+  "report": "sinusrhythmus periphere niederspannung",
+  "report_token_count": 14,
+  "target_token_count": 14,
+  "optimizer": "MLX Adam",
+  "learning_rate": 0.001,
+  "updates": 10,
+  "projector": "Linear 256 -> 4096",
+  "llm": "BioMedGPT-LM-7B-GGUF Q4_K_M converted to MLX",
+  "llm_frozen": true,
+  "ecg_encoder_frozen": true,
+  "post_update_final_loss": 2.7658846378326416,
+  "weights_file": "projector.safetensors"
+}

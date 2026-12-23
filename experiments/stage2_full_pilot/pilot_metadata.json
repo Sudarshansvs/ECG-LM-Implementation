@@ -1,0 +1,21 @@
+{
+  "experiment": "stage2_full_length_single_ecg_pilot",
+  "ecg_id": "1",
+  "sequence_length": 1708,
+  "active_loss_tokens": 1521,
+  "projector": "Linear 256 -> 4096",
+  "optimizer": "MLX Adam",
+  "learning_rate": 0.001,
+  "updates": 5,
+  "initial_loss": 0.4525427520275116,
+  "final_loss": 0.4156469404697418,
+  "loss_history": [
+    0.4525427520275116,
+    0.44621020555496216,
+    0.4383218288421631,
+    0.4295900762081146,
+    0.4203307032585144,
+    0.4156469404697418
+  ],
+  "checkpoint": "experiments/stage2_full_pilot/projector_full_pilot.npz"
+}

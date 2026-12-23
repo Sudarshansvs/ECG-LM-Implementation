@@ -1,0 +1,99 @@
+Loading BioMedGPT...
+
+Selected training ECG IDs: ['1974', '9881', '16278', '16819', '20383', '11142', '10031', '2165', '2043', '15850', '18920', '9633', '5198', '11399', '21347', '11670', '8332', '4649', '18515', '12125', '14295', '18146', '10041', '9757', '17343', '15406', '4241', '17253', '17075', '9017', '2972', '14503']
+Selected validation ECG IDs: ['6988', '6108', '1449', '16268', '9266', '20362', '18778', '7964']
+
+=== MULTI-RECORD STAGE 2 PILOT ===
+Training records: 32
+Validation records: 8
+Epochs: 3
+Gradient accumulation: 4
+Learning rate: 0.0001
+
+Evaluating Initial validation...
+ECG 6988 | Length 1745 | Loss 0.618545
+ECG 6108 | Length 1788 | Loss 0.555489
+ECG 1449 | Length 1743 | Loss 0.601320
+ECG 16268 | Length 1806 | Loss 0.553128
+ECG 9266 | Length 1702 | Loss 0.608175
+ECG 20362 | Length 1727 | Loss 0.486082
+ECG 18778 | Length 1769 | Loss 0.514305
+ECG 7964 | Length 1759 | Loss 0.511160
+Initial validation mean loss: 0.556025
+
+========== EPOCH 1/3 ==========
+Epoch 1 | Records 4/32 | Group mean loss 0.496842
+Epoch 1 | Records 8/32 | Group mean loss 0.558105
+Epoch 1 | Records 12/32 | Group mean loss 0.581597
+Epoch 1 | Records 16/32 | Group mean loss 0.612905
+Epoch 1 | Records 20/32 | Group mean loss 0.482799
+Epoch 1 | Records 24/32 | Group mean loss 0.623749
+Epoch 1 | Records 28/32 | Group mean loss 0.542704
+Epoch 1 | Records 32/32 | Group mean loss 2.202219
+
+Evaluating Epoch 1 validation...
+ECG 6988 | Length 1745 | Loss 0.615410
+ECG 6108 | Length 1788 | Loss 0.554812
+ECG 1449 | Length 1743 | Loss 0.602446
+ECG 16268 | Length 1806 | Loss 5.092436
+ECG 9266 | Length 1702 | Loss 0.607468
+ECG 20362 | Length 1727 | Loss 0.484142
+ECG 18778 | Length 1769 | Loss 0.507912
+ECG 7964 | Length 1759 | Loss 0.509866
+Epoch 1 validation mean loss: 1.121812
+
+Epoch 1 summary | Train: 0.762615 | Validation: 1.121812 | Best validation: 0.556025
+
+========== EPOCH 2/3 ==========
+Epoch 2 | Records 4/32 | Group mean loss 1.543740
+Epoch 2 | Records 8/32 | Group mean loss 0.495182
+Epoch 2 | Records 12/32 | Group mean loss 0.510154
+Epoch 2 | Records 16/32 | Group mean loss 0.487173
+Epoch 2 | Records 20/32 | Group mean loss 0.591696
+Epoch 2 | Records 24/32 | Group mean loss 0.552748
+Epoch 2 | Records 28/32 | Group mean loss 0.550942
+Epoch 2 | Records 32/32 | Group mean loss 0.627709
+
+Evaluating Epoch 2 validation...
+ECG 6988 | Length 1745 | Loss 0.615803
+ECG 6108 | Length 1788 | Loss 0.555537
+ECG 1449 | Length 1743 | Loss 0.601053
+ECG 16268 | Length 1806 | Loss 0.554069
+ECG 9266 | Length 1702 | Loss 0.607116
+ECG 20362 | Length 1727 | Loss 0.486847
+ECG 18778 | Length 1769 | Loss 0.508727
+ECG 7964 | Length 1759 | Loss 0.510414
+Epoch 2 validation mean loss: 0.554946
+New best validation checkpoint saved.
+
+Epoch 2 summary | Train: 0.669918 | Validation: 0.554946 | Best validation: 0.554946
+
+========== EPOCH 3/3 ==========
+Epoch 3 | Records 4/32 | Group mean loss 0.486458
+Epoch 3 | Records 8/32 | Group mean loss 0.490446
+Epoch 3 | Records 12/32 | Group mean loss 0.572726
+Epoch 3 | Records 16/32 | Group mean loss 0.543285
+Epoch 3 | Records 20/32 | Group mean loss 0.597508
+Epoch 3 | Records 24/32 | Group mean loss 0.562722
+Epoch 3 | Records 28/32 | Group mean loss 0.533742
+Epoch 3 | Records 32/32 | Group mean loss 0.578124
+
+Evaluating Epoch 3 validation...
+ECG 6988 | Length 1745 | Loss 0.617077
+ECG 6108 | Length 1788 | Loss 0.556248
+ECG 1449 | Length 1743 | Loss 0.601064
+ECG 16268 | Length 1806 | Loss 0.551051
+ECG 9266 | Length 1702 | Loss 0.606918
+ECG 20362 | Length 1727 | Loss 0.488049
+ECG 18778 | Length 1769 | Loss 0.508919
+ECG 7964 | Length 1759 | Loss 0.510572
+Epoch 3 validation mean loss: 0.554987
+
+Epoch 3 summary | Train: 0.545626 | Validation: 0.554987 | Best validation: 0.554946
+
+========== PILOT COMPLETED ==========
+Initial validation loss: 0.556025
+Best validation loss: 0.554946
+Best checkpoint: experiments/stage2_multi_record_pilot/projector_best.npz
+Elapsed minutes: 553.97
+Peak process memory GB: 3.14

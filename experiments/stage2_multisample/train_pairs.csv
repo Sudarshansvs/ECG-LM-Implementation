@@ -1,0 +1,5 @@
+ecg_id,report,validated_by_human,strat_fold,position
+1,sinusrhythmus periphere niederspannung,True,3,0
+2,sinusbradykardie sonst normales ekg,True,2,1
+3,sinusrhythmus normales ekg,True,5,2
+4,sinusrhythmus normales ekg,True,3,3

@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "rules": [
+    {
+      "id": "HR_001",
+      "feature": "HR_Ventr_Global",
+      "scope": "global",
+      "unit": "bpm",
+      "normal_min": 60,
+      "normal_max": 99,
+      "below_message": "Ventricular heart rate is below the cited normal range.",
+      "above_message": "Ventricular heart rate is above the cited normal range.",
+      "source": "Meek and Morris, BMJ, 2002, Reference 36",
+      "status": "enabled"
+    },
+    {
+      "id": "PR_001",
+      "feature": "PR_Int_Global",
+      "scope": "global",
+      "unit": "ms",
+      "normal_min": 120,
+      "normal_max": 200,
+      "below_message": "PR interval is shorter than the cited reference range.",
+      "above_message": "PR interval is longer than the cited reference range.",
+      "source": "Oxford Medical Education, Reference 37",
+      "status": "enabled"
+    },
+    {
+      "id": "QRS_001",
+      "feature": "QRS_Dur_Global",
+      "scope": "global",
+      "unit": "ms",
+      "normal_max_exclusive": 120,
+      "above_message": "QRS duration is prolonged relative to the cited reference threshold.",
+      "source": "Oxford Medical Education, Reference 37",
+      "status": "enabled"
+    },
+    {
+      "id": "P_AMP_001",
+      "feature": "P_Amp_X",
+      "scope": "lead",
+      "unit": "mV",
+      "normal_max": 0.25,
+      "above_message": "P-wave amplitude exceeds the commonly cited upper reference value.",
+      "source": "Meek and Morris, BMJ, 2002, Reference 36",
+      "status": "enabled"
+    },
+    {
+      "id": "P_DUR_001",
+      "feature": "P_Dur_Global",
+      "scope": "global",
+      "unit": "ms",
+      "normal_max": 120,
+      "above_message": "Global P-wave duration exceeds the cited upper reference limit.",
+      "source": "Meek and Morris, BMJ, 2002, Reference 36",
+      "status": "enabled"
+    }
+  ]
+}

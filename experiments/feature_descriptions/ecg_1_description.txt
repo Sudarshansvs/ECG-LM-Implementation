@@ -1,0 +1,145 @@
+General ECG measurements:
+Ventricular heart rate: 64 bpm
+Atrial heart rate: 64 bpm
+PR interval: 154 ms
+QRS duration: 80 ms
+QT interval: 404 ms
+Corrected QT interval (Bazett): 416 ms
+P-wave frontal axis: 42 degrees
+R-wave frontal axis: 14 degrees
+T-wave frontal axis: 46 degrees
+
+Lead I:
+P-wave amplitude: 0.102 mV
+P-wave duration: 112 ms
+Q-wave amplitude: 0 mV
+R-wave amplitude: 0.629 mV
+S-wave amplitude: 0 mV
+QRS area: 0.736 mV·ms
+ST amplitude: 0.004 mV
+T-wave amplitude: 0.18 mV
+T-wave duration: 208 ms
+
+Lead II:
+P-wave amplitude: 0.112 mV
+P-wave duration: 112 ms
+Q-wave amplitude: 0 mV
+R-wave amplitude: 0.444 mV
+S-wave amplitude: 0 mV
+QRS area: 0.576 mV·ms
+ST amplitude: 0.019 mV
+T-wave amplitude: 0.239 mV
+T-wave duration: 208 ms
+
+Lead III:
+P-wave amplitude: 0.039 mV
+P-wave duration: 80 ms
+Q-wave amplitude: 0 mV
+R-wave amplitude: 0.078 mV
+S-wave amplitude: -0.258 mV
+QRS area: -0.16 mV·ms
+ST amplitude: 0.014 mV
+T-wave amplitude: 0.068 mV
+T-wave duration: 208 ms
+
+Lead aVR:
+P-wave amplitude: -0.107 mV
+P-wave duration: 112 ms
+Q-wave amplitude: -0.537 mV
+R-wave amplitude: 0 mV
+S-wave amplitude: 0 mV
+QRS area: -0.656 mV·ms
+ST amplitude: -0.015 mV
+T-wave amplitude: -0.209 mV
+T-wave duration: 208 ms
+
+Lead aVL:
+P-wave amplitude: 0.058 mV
+P-wave duration: 112 ms
+Q-wave amplitude: 0 mV
+R-wave amplitude: 0.41 mV
+S-wave amplitude: 0 mV
+QRS area: 0.448 mV·ms
+ST amplitude: -0.005 mV
+T-wave amplitude: 0.063 mV
+T-wave duration: 208 ms
+
+Lead aVF:
+P-wave amplitude: 0.068 mV
+P-wave duration: 112 ms
+Q-wave amplitude: 0 mV
+R-wave amplitude: 0.146 mV
+S-wave amplitude: 0 mV
+QRS area: 0.208 mV·ms
+ST amplitude: 0.019 mV
+T-wave amplitude: 0.151 mV
+T-wave duration: 208 ms
+
+Lead V1:
+P-wave amplitude: 0.024 mV
+P-wave duration: 112 ms
+Q-wave amplitude: 0 mV
+R-wave amplitude: 0.087 mV
+S-wave amplitude: -0.688 mV
+QRS area: -1.068 mV·ms
+ST amplitude: -0.04 mV
+T-wave amplitude: 0.078 mV
+T-wave duration: 178 ms
+
+Lead V2:
+P-wave amplitude: 0.048 mV
+P-wave duration: 112 ms
+Q-wave amplitude: 0 mV
+R-wave amplitude: 0.361 mV
+S-wave amplitude: -1.411 mV
+QRS area: -1.504 mV·ms
+ST amplitude: -0.064 mV
+T-wave amplitude: 0.249 mV
+T-wave duration: 176 ms
+
+Lead V3:
+P-wave amplitude: 0.078 mV
+P-wave duration: 112 ms
+Q-wave amplitude: 0 mV
+R-wave amplitude: 0.507 mV
+S-wave amplitude: -0.556 mV
+QRS area: -0.192 mV·ms
+ST amplitude: -0.02 mV
+T-wave amplitude: 0.19 mV
+T-wave duration: 208 ms
+
+Lead V4:
+P-wave amplitude: 0.063 mV
+P-wave duration: 112 ms
+Q-wave amplitude: 0 mV
+R-wave amplitude: 0.561 mV
+S-wave amplitude: -0.244 mV
+QRS area: 0.29 mV·ms
+ST amplitude: -0.025 mV
+T-wave amplitude: 0.214 mV
+T-wave duration: 208 ms
+
+Lead V5:
+P-wave amplitude: 0.068 mV
+P-wave duration: 112 ms
+Q-wave amplitude: 0 mV
+R-wave amplitude: 0.585 mV
+S-wave amplitude: 0 mV
+QRS area: 0.698 mV·ms
+ST amplitude: -0.015 mV
+T-wave amplitude: 0.229 mV
+T-wave duration: 208 ms
+
+Lead V6:
+P-wave amplitude: 0.058 mV
+P-wave duration: 112 ms
+Q-wave amplitude: 0 mV
+R-wave amplitude: 0.512 mV
+S-wave amplitude: 0 mV
+QRS area: 0.888 mV·ms
+ST amplitude: 0.053 mV
+T-wave amplitude: 0.214 mV
+T-wave duration: 208 ms
+
+Rule-based ECG observations:
+No enabled reference-range rules were triggered.

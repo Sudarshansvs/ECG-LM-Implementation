@@ -1,0 +1,430 @@
+{
+  "baseline_records": [
+    {
+      "ecg_id": "6988",
+      "sequence_length": 1745,
+      "active_loss_tokens": 1566,
+      "loss": 0.6185446977615356,
+      "section_losses": {
+        "report": 4.2094502449035645,
+        "general": 1.1795828342437744,
+        "I_description": 0.870071291923523,
+        "II_description": 0.600866973400116,
+        "III_description": 0.43978726863861084,
+        "aVR_description": 0.4439612030982971,
+        "aVL_description": 0.4462003707885742,
+        "aVF_description": 0.33403775095939636,
+        "V1_description": 0.45755958557128906,
+        "V2_description": 0.35108721256256104,
+        "V3_description": 0.39839231967926025,
+        "V4_description": 0.4151323437690735,
+        "V5_description": 0.3486240804195404,
+        "V6_description": 0.4135686159133911
+      }
+    },
+    {
+      "ecg_id": "6108",
+      "sequence_length": 1788,
+      "active_loss_tokens": 1582,
+      "loss": 0.5554890036582947,
+      "section_losses": {
+        "report": 2.606109857559204,
+        "general": 1.5122294425964355,
+        "I_description": 0.9939649105072021,
+        "II_description": 0.4737449884414673,
+        "III_description": 0.4653497636318207,
+        "aVR_description": 0.40841609239578247,
+        "aVL_description": 0.4400539994239807,
+        "aVF_description": 0.32426509261131287,
+        "V1_description": 0.5065083503723145,
+        "V2_description": 0.3558957576751709,
+        "V3_description": 0.48309218883514404,
+        "V4_description": 0.37997257709503174,
+        "V5_description": 0.39030957221984863,
+        "V6_description": 0.27556103467941284
+      }
+    },
+    {
+      "ecg_id": "1449",
+      "sequence_length": 1743,
+      "active_loss_tokens": 1530,
+      "loss": 0.6013200283050537,
+      "section_losses": {
+        "report": 3.528660535812378,
+        "general": 1.6508231163024902,
+        "I_description": 0.9702387452125549,
+        "II_description": 0.40502527356147766,
+        "III_description": 0.5221531391143799,
+        "aVR_description": 0.44088879227638245,
+        "aVL_description": 0.3256824314594269,
+        "aVF_description": 0.3232812285423279,
+        "V1_description": 0.46163564920425415,
+        "V2_description": 0.46551623940467834,
+        "V3_description": 0.38592737913131714,
+        "V4_description": 0.5064554214477539,
+        "V5_description": 0.4732866883277893,
+        "V6_description": 0.36041685938835144
+      }
+    },
+    {
+      "ecg_id": "16268",
+      "sequence_length": 1806,
+      "active_loss_tokens": 1570,
+      "loss": 0.5531275868415833,
+      "section_losses": {
+        "report": 2.2005856037139893,
+        "general": 1.5045955181121826,
+        "I_description": 0.9463304877281189,
+        "II_description": 0.4366817772388458,
+        "III_description": 0.46591293811798096,
+        "aVR_description": 0.4088965952396393,
+        "aVL_description": 0.424505352973938,
+        "aVF_description": 0.32922008633613586,
+        "V1_description": 0.4585348069667816,
+        "V2_description": 0.5081202387809753,
+        "V3_description": 0.4259653389453888,
+        "V4_description": 0.38005223870277405,
+        "V5_description": 0.2850075364112854,
+        "V6_description": 0.26734837889671326
+      }
+    },
+    {
+      "ecg_id": "9266",
+      "sequence_length": 1702,
+      "active_loss_tokens": 1514,
+      "loss": 0.6081750392913818,
+      "section_losses": {
+        "report": 4.536421298980713,
+        "general": 1.5327736139297485,
+        "I_description": 1.1029682159423828,
+        "II_description": 0.4116823375225067,
+        "III_description": 0.49001333117485046,
+        "aVR_description": 0.4365665316581726,
+        "aVL_description": 0.3737024962902069,
+        "aVF_description": 0.4013727009296417,
+        "V1_description": 0.43884748220443726,
+        "V2_description": 0.4451187252998352,
+        "V3_description": 0.38758614659309387,
+        "V4_description": 0.39309582114219666,
+        "V5_description": 0.36667385697364807,
+        "V6_description": 0.2919060289859772
+      }
+    },
+    {
+      "ecg_id": "20362",
+      "sequence_length": 1727,
+      "active_loss_tokens": 1547,
+      "loss": 0.48608192801475525,
+      "section_losses": {
+        "report": 4.251569747924805,
+        "general": 1.044374942779541,
+        "I_description": 0.9320351481437683,
+        "II_description": 0.46564415097236633,
+        "III_description": 0.3649299144744873,
+        "aVR_description": 0.439765989780426,
+        "aVL_description": 0.401546448469162,
+        "aVF_description": 0.30767786502838135,
+        "V1_description": 0.36664101481437683,
+        "V2_description": 0.3113952577114105,
+        "V3_description": 0.4716969430446625,
+        "V4_description": 0.32878175377845764,
+        "V5_description": 0.33076968789100647,
+        "V6_description": 0.3708198070526123
+      }
+    },
+    {
+      "ecg_id": "18778",
+      "sequence_length": 1769,
+      "active_loss_tokens": 1589,
+      "loss": 0.5143052935600281,
+      "section_losses": {
+        "report": 4.414288520812988,
+        "general": 1.0518170595169067,
+        "I_description": 0.8673114776611328,
+        "II_description": 0.40691739320755005,
+        "III_description": 0.451416939496994,
+        "aVR_description": 0.42361515760421753,
+        "aVL_description": 0.37267616391181946,
+        "aVF_description": 0.3186039924621582,
+        "V1_description": 0.4671158790588379,
+        "V2_description": 0.3475304841995239,
+        "V3_description": 0.31545668840408325,
+        "V4_description": 0.3688376545906067,
+        "V5_description": 0.30864250659942627,
+        "V6_description": 0.315480500459671
+      }
+    },
+    {
+      "ecg_id": "7964",
+      "sequence_length": 1759,
+      "active_loss_tokens": 1546,
+      "loss": 0.5111603736877441,
+      "section_losses": {
+        "report": 2.2778806686401367,
+        "general": 1.4860970973968506,
+        "I_description": 1.0041141510009766,
+        "II_description": 0.4162589907646179,
+        "III_description": 0.565779983997345,
+        "aVR_description": 0.41764330863952637,
+        "aVL_description": 0.4986426830291748,
+        "aVF_description": 0.32579633593559265,
+        "V1_description": 0.44432857632637024,
+        "V2_description": 0.5479514598846436,
+        "V3_description": 0.4197060465812683,
+        "V4_description": 0.3803234398365021,
+        "V5_description": 0.3906821012496948,
+        "V6_description": 0.3340054154396057
+      }
+    }
+  ],
+  "trained_records": [
+    {
+      "ecg_id": "6988",
+      "sequence_length": 1745,
+      "active_loss_tokens": 1566,
+      "loss": 0.615802526473999,
+      "section_losses": {
+        "report": 4.169660568237305,
+        "general": 1.1583385467529297,
+        "I_description": 0.86445552110672,
+        "II_description": 0.5974794626235962,
+        "III_description": 0.4395461678504944,
+        "aVR_description": 0.44191133975982666,
+        "aVL_description": 0.4460759460926056,
+        "aVF_description": 0.3356659412384033,
+        "V1_description": 0.45474255084991455,
+        "V2_description": 0.35086020827293396,
+        "V3_description": 0.3983391523361206,
+        "V4_description": 0.4160156548023224,
+        "V5_description": 0.34902212023735046,
+        "V6_description": 0.4130721986293793
+      }
+    },
+    {
+      "ecg_id": "6108",
+      "sequence_length": 1788,
+      "active_loss_tokens": 1582,
+      "loss": 0.555537223815918,
+      "section_losses": {
+        "report": 2.603724718093872,
+        "general": 1.5082918405532837,
+        "I_description": 0.9996427297592163,
+        "II_description": 0.4733303487300873,
+        "III_description": 0.4638698101043701,
+        "aVR_description": 0.407614141702652,
+        "aVL_description": 0.43881723284721375,
+        "aVF_description": 0.3240484893321991,
+        "V1_description": 0.5059573650360107,
+        "V2_description": 0.35608571767807007,
+        "V3_description": 0.4821811616420746,
+        "V4_description": 0.38025084137916565,
+        "V5_description": 0.3900050222873688,
+        "V6_description": 0.2758709490299225
+      }
+    },
+    {
+      "ecg_id": "1449",
+      "sequence_length": 1743,
+      "active_loss_tokens": 1530,
+      "loss": 0.6010534763336182,
+      "section_losses": {
+        "report": 3.528268337249756,
+        "general": 1.6413480043411255,
+        "I_description": 0.9691261053085327,
+        "II_description": 0.40613046288490295,
+        "III_description": 0.5217885971069336,
+        "aVR_description": 0.4402224123477936,
+        "aVL_description": 0.32607659697532654,
+        "aVF_description": 0.3234686255455017,
+        "V1_description": 0.46194300055503845,
+        "V2_description": 0.4657851457595825,
+        "V3_description": 0.38524970412254333,
+        "V4_description": 0.5067771077156067,
+        "V5_description": 0.4730333089828491,
+        "V6_description": 0.3604167401790619
+      }
+    },
+    {
+      "ecg_id": "16268",
+      "sequence_length": 1806,
+      "active_loss_tokens": 1570,
+      "loss": 0.5540690422058105,
+      "section_losses": {
+        "report": 2.196666717529297,
+        "general": 1.5308806896209717,
+        "I_description": 0.9501002430915833,
+        "II_description": 0.4403155446052551,
+        "III_description": 0.4674655497074127,
+        "aVR_description": 0.4057811200618744,
+        "aVL_description": 0.42358633875846863,
+        "aVF_description": 0.33033445477485657,
+        "V1_description": 0.45859453082084656,
+        "V2_description": 0.5102337002754211,
+        "V3_description": 0.4262426495552063,
+        "V4_description": 0.3814312219619751,
+        "V5_description": 0.2876627743244171,
+        "V6_description": 0.2681240737438202
+      }
+    },
+    {
+      "ecg_id": "9266",
+      "sequence_length": 1702,
+      "active_loss_tokens": 1514,
+      "loss": 0.6071155071258545,
+      "section_losses": {
+        "report": 4.509704113006592,
+        "general": 1.5232635736465454,
+        "I_description": 1.1020441055297852,
+        "II_description": 0.4117096960544586,
+        "III_description": 0.48949435353279114,
+        "aVR_description": 0.43578651547431946,
+        "aVL_description": 0.37362274527549744,
+        "aVF_description": 0.4010237455368042,
+        "V1_description": 0.43685075640678406,
+        "V2_description": 0.4451516568660736,
+        "V3_description": 0.3879941999912262,
+        "V4_description": 0.3932204246520996,
+        "V5_description": 0.36711999773979187,
+        "V6_description": 0.29236093163490295
+      }
+    },
+    {
+      "ecg_id": "20362",
+      "sequence_length": 1727,
+      "active_loss_tokens": 1547,
+      "loss": 0.48684677481651306,
+      "section_losses": {
+        "report": 4.335785388946533,
+        "general": 1.0417226552963257,
+        "I_description": 0.9277684092521667,
+        "II_description": 0.46512463688850403,
+        "III_description": 0.36332449316978455,
+        "aVR_description": 0.4390110969543457,
+        "aVL_description": 0.40188586711883545,
+        "aVF_description": 0.30762264132499695,
+        "V1_description": 0.36684349179267883,
+        "V2_description": 0.3112426698207855,
+        "V3_description": 0.47339001297950745,
+        "V4_description": 0.3287351727485657,
+        "V5_description": 0.3303509056568146,
+        "V6_description": 0.37096667289733887
+      }
+    },
+    {
+      "ecg_id": "18778",
+      "sequence_length": 1769,
+      "active_loss_tokens": 1589,
+      "loss": 0.5087273120880127,
+      "section_losses": {
+        "report": 4.218319416046143,
+        "general": 1.0581989288330078,
+        "I_description": 0.8587221503257751,
+        "II_description": 0.4066687822341919,
+        "III_description": 0.4515710473060608,
+        "aVR_description": 0.4210461974143982,
+        "aVL_description": 0.37243711948394775,
+        "aVF_description": 0.31961825489997864,
+        "V1_description": 0.46439772844314575,
+        "V2_description": 0.3487250804901123,
+        "V3_description": 0.3150792419910431,
+        "V4_description": 0.368476003408432,
+        "V5_description": 0.30839070677757263,
+        "V6_description": 0.31415456533432007
+      }
+    },
+    {
+      "ecg_id": "7964",
+      "sequence_length": 1759,
+      "active_loss_tokens": 1546,
+      "loss": 0.5104138851165771,
+      "section_losses": {
+        "report": 2.206979513168335,
+        "general": 1.482649326324463,
+        "I_description": 1.0103296041488647,
+        "II_description": 0.42020121216773987,
+        "III_description": 0.5608947277069092,
+        "aVR_description": 0.4176297187805176,
+        "aVL_description": 0.4968447685241699,
+        "aVF_description": 0.3252171576023102,
+        "V1_description": 0.4452906548976898,
+        "V2_description": 0.5454205870628357,
+        "V3_description": 0.41719287633895874,
+        "V4_description": 0.38279831409454346,
+        "V5_description": 0.39132270216941833,
+        "V6_description": 0.33515989780426025
+      }
+    }
+  ],
+  "section_summary": {
+    "report": {
+      "random_mean_loss": 3.5031208097934723,
+      "trained_mean_loss": 3.471138596534729,
+      "change_percent": -0.9129634687257276
+    },
+    "general": {
+      "random_mean_loss": 1.3702867031097412,
+      "trained_mean_loss": 1.3680866956710815,
+      "change_percent": -0.16055088571369414
+    },
+    "I_description": {
+      "random_mean_loss": 0.9608793035149574,
+      "trained_mean_loss": 0.9602736085653305,
+      "change_percent": -0.06303548712218611
+    },
+    "II_description": {
+      "random_mean_loss": 0.45210273563861847,
+      "trained_mean_loss": 0.452620018273592,
+      "change_percent": 0.11441705484105014
+    },
+    "III_description": {
+      "random_mean_loss": 0.47066790983080864,
+      "trained_mean_loss": 0.46974434331059456,
+      "change_percent": -0.1962246630636187
+    },
+    "aVR_description": {
+      "random_mean_loss": 0.4274692088365555,
+      "trained_mean_loss": 0.42612531781196594,
+      "change_percent": -0.3143831173822348
+    },
+    "aVL_description": {
+      "random_mean_loss": 0.41037624329328537,
+      "trained_mean_loss": 0.40991832688450813,
+      "change_percent": -0.11158453157581441
+    },
+    "aVF_description": {
+      "random_mean_loss": 0.33303188160061836,
+      "trained_mean_loss": 0.33337491378188133,
+      "change_percent": 0.10300280550146976
+    },
+    "V1_description": {
+      "random_mean_loss": 0.4501464180648327,
+      "trained_mean_loss": 0.4493275098502636,
+      "change_percent": -0.18192041116078544
+    },
+    "V2_description": {
+      "random_mean_loss": 0.41657692193984985,
+      "trained_mean_loss": 0.41668809577822685,
+      "change_percent": 0.026687469353631515
+    },
+    "V3_description": {
+      "random_mean_loss": 0.41097788140177727,
+      "trained_mean_loss": 0.41070862486958504,
+      "change_percent": -0.06551606409421377
+    },
+    "V4_description": {
+      "random_mean_loss": 0.39408140629529953,
+      "trained_mean_loss": 0.3947130925953388,
+      "change_percent": 0.1602933530860235
+    },
+    "V5_description": {
+      "random_mean_loss": 0.3617495037615299,
+      "trained_mean_loss": 0.36211344227194786,
+      "change_percent": 0.1006051166991652
+    },
+    "V6_description": {
+      "random_mean_loss": 0.32863833010196686,
+      "trained_mean_loss": 0.32876575365662575,
+      "change_percent": 0.038773187114039306
+    }
+  }
+}

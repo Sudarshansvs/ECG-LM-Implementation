@@ -1,0 +1,33 @@
+ecg_id,report,validated_by_human,strat_fold,position
+1,sinusrhythmus periphere niederspannung,True,3,0
+2,sinusbradykardie sonst normales ekg,True,2,1
+3,sinusrhythmus normales ekg,True,5,2
+4,sinusrhythmus normales ekg,True,3,3
+5,sinusrhythmus normales ekg,True,4,4
+6,sinusrhythmus normales ekg,True,4,5
+7,"sinusrhythmus linkstyp t abnormal, wahrscheinlich    inferiorer myokardschaden qt-verlÄngerung",True,7,6
+11,sinus arrhythmie sonst normales ekg,True,5,7
+12,sinusbradykardie sonst normales ekg,True,8,8
+13,sinusrhythmus normales ekg,True,2,9
+14,sinusrhythmus normales ekg,True,7,10
+15,sinus arrhythmie sonst normales ekg,True,3,11
+16,sinusrhythmus normales ekg,True,6,12
+19,sinusrhythmus p-verbreiterung,True,7,13
+21,sinusrhythmus normales ekg,True,6,14
+22,sinusrhythmus linkstyp unspezifisches abnormales t,True,4,15
+24,sinusrhythmus normales ekg,True,3,16
+25,sinusrhythmus normales ekg,True,4,17
+27,sinusrhythmus linkstyp sonst normales ekg,True,6,18
+29,sinusrhythmus normales ekg,True,4,19
+31,sinusrhythmus normales ekg,True,6,20
+32,sinusrhythmus rechtstyp linksposteriorer hemiblock,True,1,21
+33,sinusrhythmus normales ekg,True,3,22
+35,sinusrhythmus normales ekg,True,1,23
+36,sinusrhythmus normales ekg,True,1,24
+37,sinus arrhythmie sonst normales ekg,True,1,25
+42,sinusrhythmus normales ekg,True,6,26
+43,sinusrhythmus normales ekg,True,8,27
+44,sinusrhythmus periphere niederspannung,True,4,28
+45,sinusrhythmus unvollstÄndiger rechtsschenkelblock sonst normales ekg,True,1,29
+46,sinusrhythmus normales ekg,True,2,30
+50,"sinusrhythmus p-verbreiterung linkstyp t abnormal, wahrscheinlich    inferiorer myokardschaden",True,7,31

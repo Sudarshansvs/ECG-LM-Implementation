@@ -1,0 +1,48 @@
+{
+  "experiment": "stage2_experiment_b",
+  "training_samples": 32,
+  "validation_samples": 16,
+  "epochs": 5,
+  "completed_epochs": 5,
+  "updates_completed": 192,
+  "learning_rate": 0.001,
+  "optimizer": "MLX Adam",
+  "projector": "Linear 256 -> 4096",
+  "llm": "BioMedGPT-LM-7B-GGUF Q4_K_M converted to MLX",
+  "llm_frozen": true,
+  "ecg_encoder_frozen": true,
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "mean_train_loss": 4.79411178125,
+      "execution": "initial_run",
+      "checkpoint": "projector_saved"
+    },
+    {
+      "epoch": 2,
+      "mean_train_loss": 1.77169,
+      "execution": "initial_run",
+      "checkpoint": "projector_saved_optimizer_save_failed"
+    },
+    {
+      "epoch": 2,
+      "mean_train_loss": 1.0107433521188796,
+      "execution": "recovery_run_repeated_epoch",
+      "checkpoint": "projector_and_optimizer_saved"
+    },
+    {
+      "epoch": 3,
+      "mean_train_loss": 0.7222330369695555
+    },
+    {
+      "epoch": 4,
+      "mean_train_loss": 0.5568448539124802
+    },
+    {
+      "epoch": 5,
+      "mean_train_loss": 0.5137353208847344
+    }
+  ],
+  "training_execution_note": "Epoch 1 and the first Epoch 2 completed in the initial run. The first Epoch 2 projector checkpoint was saved, but optimizer serialization failed. Recovery resumed from that projector with fresh Adam state and repeated Epoch 2, followed by Epochs 3-5.",
+  "optimizer_recovery": "Adam state reset before repeated Epoch 2; optimizer state saved successfully from the recovery run onward."
+}

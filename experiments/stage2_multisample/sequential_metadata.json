@@ -1,0 +1,51 @@
+{
+  "experiment": "stage2_multisample_4train_2val_sequential",
+  "training_ecg_ids": [
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "validation_ecg_ids": [
+    "8",
+    "10"
+  ],
+  "epochs": 5,
+  "updates": 20,
+  "batch_size": 1,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "llm_frozen": true,
+  "ecg_encoder_frozen": true,
+  "initial_train_loss": 7.675330758094788,
+  "final_train_loss": 3.6856369376182556,
+  "initial_validation_loss": 7.679362773895264,
+  "final_validation_loss": 4.6438658237457275,
+  "training_loss_history": [
+    7.261669158935547,
+    5.53386926651001,
+    6.367395401000977,
+    5.411665439605713,
+    3.8979387283325195,
+    4.429300308227539,
+    4.589890956878662,
+    4.557797908782959,
+    3.489319324493408,
+    4.291316509246826,
+    4.3223419189453125,
+    4.2766337394714355,
+    3.31670880317688,
+    4.185992240905762,
+    4.122647285461426,
+    4.079314708709717,
+    3.133679151535034,
+    4.091904163360596,
+    3.95332407951355,
+    3.9156296253204346
+  ],
+  "final_validation_losses_per_sample": [
+    5.409708499908447,
+    3.878023147583008
+  ],
+  "weights_file": "projector_4sample_sequential.safetensors"
+}

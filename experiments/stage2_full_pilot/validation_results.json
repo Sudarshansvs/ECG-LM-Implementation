@@ -1,0 +1,35 @@
+{
+  "records": [
+    {
+      "ecg_id": "8",
+      "sequence_length": 1753,
+      "active_loss_tokens": 1567,
+      "loss": 0.5249815583229065
+    },
+    {
+      "ecg_id": "10",
+      "sequence_length": 1791,
+      "active_loss_tokens": 1604,
+      "loss": 0.42387688159942627
+    },
+    {
+      "ecg_id": "26",
+      "sequence_length": 1735,
+      "active_loss_tokens": 1538,
+      "loss": 1.6191455125808716
+    },
+    {
+      "ecg_id": "28",
+      "sequence_length": 1829,
+      "active_loss_tokens": 1632,
+      "loss": 1.6244664192199707
+    },
+    {
+      "ecg_id": "30",
+      "sequence_length": 1850,
+      "active_loss_tokens": 1631,
+      "loss": 0.5055491328239441
+    }
+  ],
+  "mean_validation_loss": 0.9396039009094238
+}

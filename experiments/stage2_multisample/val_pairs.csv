@@ -1,0 +1,3 @@
+ecg_id,report,validated_by_human,strat_fold,position
+8,sinusrhythmus linkstyp qrs(t) abnormal    inferiorer infarkt     alter unbest.,True,9,0
+10,sinusrhythmus normales ekg,True,9,1
